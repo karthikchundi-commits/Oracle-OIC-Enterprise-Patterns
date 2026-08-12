@@ -1,9 +1,6 @@
 # Oracle OIC Enterprise Patterns
 
-A curated library of production-grade **Oracle Integration Cloud (OIC)** patterns for enterprise ERP integrations — built from 16 years of real-world Oracle ERP Cloud, Oracle EBS, and OIC implementations across energy, financial services, and manufacturing sectors.
-
-**Maintainer:** Venkata Ramachandra Karthik Chundi — Staff Software Engineer, GE Vernova
-**Contact:** venkatakarthikchundi@gmail.com
+A curated library of production-grade **Oracle Integration Cloud (OIC)** patterns for enterprise ERP integrations.
 
 ---
 
@@ -11,7 +8,7 @@ A curated library of production-grade **Oracle Integration Cloud (OIC)** pattern
 
 Oracle Integration Cloud is powerful, but production-grade enterprise integrations require battle-tested patterns that go beyond the official documentation. This library captures:
 
-- Real-world implementation patterns proven across Fortune 500 deployments
+- Implementation patterns for resilient, enterprise-scale integrations
 - Error handling and retry strategies that survive enterprise-scale failures
 - ERP adapter configurations for complex Oracle Cloud and EBS environments
 - Performance and scalability patterns for high-volume integrations
@@ -78,15 +75,13 @@ Patterns for securing enterprise integrations in regulated environments.
 
 ---
 
-## Real-World Use Cases
+## Illustrative Use Cases
 
 | Use Case | Industry | Description |
 |---|---|---|
-| [Digital Collections Automation](use-cases/digital-collections-automation/) | Financial / Energy | AI-driven accounts receivable automation — $500K annual savings pattern |
-| [Financial Close Integration](use-cases/financial-close-integration/) | Enterprise | Month-end close automation across ERP and reporting systems |
-| [Electric Market Operations](use-cases/electric-market-operations/) | Energy / Utilities | Real-time ERP integration with electric market operational data |
-| [EBS to ERP Cloud Migration](use-cases/ebs-to-erp-cloud-migration/) | Enterprise | Data migration patterns for Oracle EBS to Oracle ERP Cloud transitions |
-| [Supply Chain Integration](use-cases/supply-chain-integration/) | Manufacturing | OIC patterns for supplier, inventory, and procurement integrations |
+| Financial Close Integration | Enterprise | Month-end close automation across ERP and reporting systems |
+| EBS to ERP Cloud Migration | Enterprise | Data migration patterns for Oracle EBS to Oracle ERP Cloud transitions |
+| Supply Chain Integration | Manufacturing | OIC patterns for supplier, inventory, and procurement integrations |
 
 ---
 
@@ -126,23 +121,6 @@ Areas where contributions are especially valuable:
 
 ---
 
-## About the Maintainer
-
-**Venkata Ramachandra Karthik Chundi** is a Staff Software Engineer at GE Vernova with 16 years of Oracle ERP Cloud, Oracle EBS, and Oracle Integration Cloud experience. He has led enterprise OIC implementations at Deloitte for Fortune 500 clients and architected integration systems processing millions of transactions in the energy sector.
-
-- Email: venkatakarthikchundi@gmail.com
-- LinkedIn: [LinkedIn Profile](#)
-- Published Research: [LJRCST Vol. 25, Issue 3](https://londonic.uk/js/index.php/ljrcst)
-- Oracle Community: [community.oracle.com](#)
-
----
-
 ## License
 
 Apache License 2.0 — see [LICENSE](LICENSE) for details.
-
----
-
-## Star This Repository
-
-If these patterns help your OIC implementations, please ⭐ star this repository. Stars help the Oracle community discover this resource.
